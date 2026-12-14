@@ -10,12 +10,12 @@ export const organization = {
 }
 
 export const programs = [
-  { icon: '⚽', title: 'Play-based learning', text: 'After-school games that weave literacy, health education, and teamwork into every drill on the pitch.' },
-  { icon: '✦', title: "Girls’ empowerment", text: 'Dedicated girls’ football and netball leagues paired with mentorship to help teenage girls thrive in school.' },
-  { icon: '◎', title: 'Inclusion', text: 'Adapted equipment and mixed-ability sessions so children with disabilities play side by side with peers.' },
-  { icon: '✓', title: 'Coach training and safeguarding', text: 'Equipping local youth leaders with coaching skills, first aid, and strong child protection standards.' },
-  { icon: '◉', title: 'Youth voice in policy', text: 'Supporting young people to speak with community leaders about safe play spaces and youth rights.' },
-  { icon: '↗', title: 'Partnerships', text: 'Working with schools, local organizations, and supporters to expand opportunities, pitches, and equipment.' },
+  { icon: '⚽', title: 'Sports for development', text: 'Use football, netball, and play to build confidence, teamwork, and positive community participation.' },
+  { icon: '✦', title: 'Health and wellbeing', text: 'Promote physical and mental wellbeing through active play, healthy habits, safe spaces, and supportive relationships.' },
+  { icon: '◎', title: 'Education, learning and talent development', text: 'Support school engagement, literacy, learning, and the discovery and growth of young people’s talents.' },
+  { icon: '✓', title: 'Life skills and personal development', text: 'Build communication, decision-making, confidence, resilience, and other practical skills for life.' },
+  { icon: '◉', title: 'Gender equality and social inclusion', text: 'Create safe, inclusive opportunities where girls, young women, and children of all abilities can participate and lead.' },
+  { icon: '↗', title: 'Youth empowerment, leadership and community development', text: 'Support young people to take initiative, lead local action, and work with families and community leaders.' },
 ]
 
 export const startingStats = [

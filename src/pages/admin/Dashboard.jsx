@@ -28,5 +28,24 @@ export default function Dashboard() {
     return () => { active = false }
   }, [])
   const actions = [['/admin/news/new', 'Write a news story'], ['/admin/gallery', 'Manage photos'], ['/admin/events', 'Add an event'], ['/admin/enquiries', 'Read enquiries']]
-  return <><AdminPageHeading title="Dashboard" description="A quick look at your website and community messages." /><FetchStatus loading={loading} error={error} />{counts && <><div className="grid grid-cols-2 gap-4 xl:grid-cols-4">{Object.entries({ Posts: counts.posts, Photos: counts.photos, Events: counts.events, 'New enquiries': counts.inquiries }).map(([label, value]) => <Card key={label}><p className="text-sm font-semibold text-muted-dark">{label}</p><p className="mt-2 font-display text-4xl font-bold tabular-nums text-brand-red">{value}</p></Card>)}</div><section className="mt-8"><h2 className="mb-4 font-display text-headline-md font-bold">Quick actions</h2><div className="grid gap-3 sm:grid-cols-2">{actions.map(([to, label]) => <Link key={to} to={to} className="flex min-h-14 items-center justify-between rounded-xl border border-border-subtle bg-white px-5 font-semibold hover:border-brand-red hover:text-brand-red">{label}<span aria-hidden="true">→</span></Link>)}</div></section></>}</>
+  return <>
+    <AdminPageHeading title="Dashboard" description="A quick look at your website and community messages." />
+    <FetchStatus loading={loading} error={error} />
+    {counts && <>
+      <div className="grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 sm:gap-4 xl:grid-cols-4">
+        {Object.entries({ Posts: counts.posts, Photos: counts.photos, Events: counts.events, 'New enquiries': counts.inquiries }).map(([label, value]) => <Card key={label} className="min-w-0 !p-4 sm:!p-6">
+          <p className="text-sm font-semibold text-muted-dark">{label}</p>
+          <p className="mt-1 font-display text-3xl font-bold tabular-nums text-brand-red sm:mt-2 sm:text-4xl">{value}</p>
+        </Card>)}
+      </div>
+      <section className="mt-7 sm:mt-8">
+        <h2 className="mb-3 font-display text-headline-sm font-bold sm:mb-4 sm:text-headline-md">Quick actions</h2>
+        <div className="grid gap-2 sm:grid-cols-2 sm:gap-3">
+          {actions.map(([to, label]) => <Link key={to} to={to} className="flex min-h-14 min-w-0 items-center justify-between gap-3 rounded-xl border border-border-subtle bg-white px-4 py-3 font-semibold hover:border-brand-red hover:text-brand-red sm:px-5">
+            <span className="min-w-0">{label}</span><span aria-hidden="true" className="shrink-0">→</span>
+          </Link>)}
+        </div>
+      </section>
+    </>}
+  </>
 }
